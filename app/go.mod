@@ -1,4 +1,4 @@
-module github.com/psychedelicnekopunch/helloworld-prod-go
+module github.com/psychedelicnekopunch/helloworld-go
 
 go 1.27.3
 

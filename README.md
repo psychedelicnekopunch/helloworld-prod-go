@@ -21,7 +21,7 @@ http://localhost:8080/ にアクセス
 ### build
 
 ```bash
-$ cd /path/to/helloworld-prod-go/app
+$ cd /path/to/helloworld-go/app
 $ go build main.go
 ```
 
@@ -29,7 +29,7 @@ $ go build main.go
 
 ```bash
 $ go install github.com/air-verse/air@latest
-$ cd /path/to/helloworld-prod-go/app
+$ cd /path/to/helloworld-go/app
 $ air -c .air.toml
 ```
 
@@ -78,27 +78,27 @@ $ sudo supervisorctl shutdown
 #### プロダクト起動
 
 ```bash
-$ sudo supervisorctl start helloworld-prod-go
+$ sudo supervisorctl start helloworld-go
 ```
 
 
 #### プロダクト再起動
 
 ```bash
-$ sudo supervisorctl restart helloworld-prod-go
+$ sudo supervisorctl restart helloworld-go
 ```
 
 
 #### プロダクト停止
 
 ```bash
-$ sudo supervisorctl stop helloworld-prod-go
+$ sudo supervisorctl stop helloworld-go
 ```
 
 
 #### プロダクト削除
 
 ```bash
-$ sudo supervisorctl remove helloworld-prod-go
+$ sudo supervisorctl remove helloworld-go
 ```
 

@@ -1,8 +1,8 @@
 
 services:
-    helloworld-prod-go-app:
+    helloworld-go-app:
         depends_on:
-            - helloworld-prod-go-go
+            - helloworld-go-go
         image: nginx:1.27.2
         volumes:
             - ./app:/var/www/html
@@ -11,7 +11,7 @@ services:
             - 8080:80
         tty: true
         working_dir: /var/www/html
-    helloworld-prod-go-go:
+    helloworld-go-go:
         build:
             context: .
             dockerfile: ./go/Dockerfile
